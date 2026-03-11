@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Akio">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form name="Grocery" action="checkout.html" onsubmit="return validateForm()">
+            <label for="costumerName">Customer Name:</label>
+            <input type="text" name="costumerName" id="costumerName" required >
+            <br><br>
+
+            <label for="downy">Dear costumer, how many packets of downy will you buy? (downy = 1 peso per packet)</label>
+            <input type="number" name="downy" id="downy" required min="0">
+            <br><br>
+
+            <label for="pear">Valued costumer, how many pieces of pairs will you buy? (pairs = 10pesos each)</label>
+            <input type="number" name="pear" id="pear" required min="0">
+            <br><br>
+
+            <label for="meat">Valued costumer, how many chunks of meat will you buy? (meat = 15pesos each chunk)</label>
+            <input type="number" name="meat" id="meat" required min="0">
+            <br><br>
+
+            <label for="wine">Dear costumer, how many bottles of wine will you buy? (wine = 600pesos )</label>
+            <input type="number" name="wine" id="wine" required min="0">
+            <br><br>
+
+               <label for="fish">Dear costumer, how many bottles of fish will you buy? (fish = 200pesos per kg)</label>
+            <input type="number" name="fish" id="fish" required min="0">
+            <br><br>
+
+            <label for="budget">Goodday costumer what is your budget?</label>
+            <input type="number" name="budget" id="budget" required>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
